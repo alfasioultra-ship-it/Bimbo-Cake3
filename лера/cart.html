@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bimbo cake · Корзина</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="wrapper">
+        <header>
+            <div class="logo">Bimbo Cake</div>
+            <nav>
+                <a href="index.html">Главная</a>
+                <a href="catalog.html">Каталог</a>
+                <a href="cart.html">Корзина</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+            <div class="tools">
+                <div class="cart-icon-wrapper" onclick="location.href='cart.html'">
+                    <svg class="cart-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6 19C6 20.1 6.9 21 8 21C9.1 21 10 20.1 10 19C10 17.9 9.1 17 8 17C6.9 17 6 17.9 6 19Z" fill="#FF69B4" stroke="#FF69B4" stroke-width="1.5"/>
+                        <path d="M15 19C15 20.1 15.9 21 17 21C18.1 21 19 20.1 19 19C19 17.9 18.1 17 17 17C15.9 17 15 17.9 15 19Z" fill="#FF69B4" stroke="#FF69B4" stroke-width="1.5"/>
+                        <path d="M1 1H4L6.5 14.5H19L22 4H5" fill="none" stroke="#FF69B4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="8" cy="14" r="1.5" fill="#FFB6C1" stroke="#FF69B4" stroke-width="1"/>
+                        <circle cx="17" cy="14" r="1.5" fill="#FFB6C1" stroke="#FF69B4" stroke-width="1"/>
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+                <div class="user-icon-wrapper" onclick="location.href='account.html'">
+                    <svg class="user-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="8" r="4" fill="#FFB6C1" stroke="#FF69B4" stroke-width="1.5"/>
+                        <path d="M5 20V19C5 15.1 8.1 12 12 12C15.9 12 19 15.1 19 19V20" fill="none" stroke="#FF69B4" stroke-width="1.8" stroke-linecap="round"/>
+                        <path d="M12 12C13.5 12 14.8 12.6 15.7 13.5" fill="none" stroke="#FFB6C1" stroke-width="1.5" stroke-linecap="round"/>
+                        <circle cx="12" cy="8" r="3.5" fill="none" stroke="#FF69B4" stroke-width="1.5"/>
+                    </svg>
+                </div>
+            </div>
+        </header>
+
+        <section class="hero small-hero">
+            <div class="hero-text">
+                <h1>Корзина</h1>
+                <p>Ваши выбранные десерты</p>
+            </div>
+        </section>
+
+        <div class="cart-container">
+            <div id="cartItems" class="cart-items"></div>
+            <div class="cart-summary">
+                <h3>Итого:</h3>
+                <div class="total-price" id="totalPrice">0 ₽</div>
+                <button class="btn checkout-btn" id="checkoutBtn">Оформить заказ</button>
+                <button class="btn clear-cart-btn" id="clearCartBtn">Очистить корзину</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

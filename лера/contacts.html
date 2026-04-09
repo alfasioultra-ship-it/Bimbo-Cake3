@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bimbo cake · Контакты</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="wrapper">
+        <header>
+            <div class="logo">Bimbo Cake</div>
+            <nav>
+                <a href="index.html">Главная</a>
+                <a href="catalog.html">Каталог</a>
+                <a href="cart.html">Корзина</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+            <div class="tools">
+                <div class="cart-icon-wrapper" onclick="location.href='cart.html'">
+                    <svg class="cart-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6 19C6 20.1 6.9 21 8 21C9.1 21 10 20.1 10 19C10 17.9 9.1 17 8 17C6.9 17 6 17.9 6 19Z" fill="#FF69B4" stroke="#FF69B4" stroke-width="1.5"/>
+                        <path d="M15 19C15 20.1 15.9 21 17 21C18.1 21 19 20.1 19 19C19 17.9 18.1 17 17 17C15.9 17 15 17.9 15 19Z" fill="#FF69B4" stroke="#FF69B4" stroke-width="1.5"/>
+                        <path d="M1 1H4L6.5 14.5H19L22 4H5" fill="none" stroke="#FF69B4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="8" cy="14" r="1.5" fill="#FFB6C1" stroke="#FF69B4" stroke-width="1"/>
+                        <circle cx="17" cy="14" r="1.5" fill="#FFB6C1" stroke="#FF69B4" stroke-width="1"/>
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+                <div class="user-icon-wrapper" onclick="location.href='account.html'">
+                    <svg class="user-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="8" r="4" fill="#FFB6C1" stroke="#FF69B4" stroke-width="1.5"/>
+                        <path d="M5 20V19C5 15.1 8.1 12 12 12C15.9 12 19 15.1 19 19V20" fill="none" stroke="#FF69B4" stroke-width="1.8" stroke-linecap="round"/>
+                        <path d="M12 12C13.5 12 14.8 12.6 15.7 13.5" fill="none" stroke="#FFB6C1" stroke-width="1.5" stroke-linecap="round"/>
+                        <circle cx="12" cy="8" r="3.5" fill="none" stroke="#FF69B4" stroke-width="1.5"/>
+                    </svg>
+                </div>
+            </div>
+        </header>
+
+        <section class="hero small-hero">
+            <div class="hero-text">
+                <h1>Контакты</h1>
+            </div>
+        </section>
+
+        <div class="contacts-content">
+            <div class="contacts-info">
+                <div class="info-card">
+                    <h3>📍 Адрес</h3>
+                    <p>г. Москва, ул. Сладкая, 15</p>
+                </div>
+                <div class="info-card">
+                    <h3>📞 Телефон</h3>
+                    <p>+7 (999) 123-45-67</p>
+                </div>
+                <div class="info-card">
+                    <h3>✉️ Email</h3>
+                    <p>hello@bimbocake.ru</p>
+                </div>
+                <div class="info-card">
+                    <h3>⏰ Режим работы</h3>
+                    <p>Ежедневно 10:00 - 21:00</p>
+                </div>
+            </div>
+            
+            <div class="contact-form">
+                <h3>Напишите нам</h3>
+                <form id="feedbackForm">
+                    <input type="text" placeholder="Ваше имя" required>
+                    <input type="email" placeholder="Email" required>
+                    <textarea placeholder="Ваше сообщение" rows="4" required></textarea>
+                    <button type="submit" class="btn">Отправить</button>
+                </form>
+            </div>
+            
+            <div class="map-placeholder">
+                <h3>Как нас найти</h3>
+                <div class="map-block">🗺️ Карта: ул. Сладкая, 15 (м. Кондитерская)</div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
